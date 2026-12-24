@@ -7,11 +7,6 @@
   padding-bottom: 96px;
 }
 
-.header__menu {
-  padding-bottom: 2px;
-  padding-left: 12px;
-}
-
 .header__links-list {
   display: flex;
   gap: 32px;
@@ -27,7 +22,7 @@
   list-style: none;
 }
 
-.header__link {
+.menu__link {
   text-decoration: underline;
   text-underline-position: under;
 }
@@ -273,9 +268,9 @@
   text-underline-position: under;
 }
 
-.footer__menu-link {
-  text-decoration: underline;
-  text-underline-position: under;
+.header__menu {
+  padding-bottom: 2px;
+  padding-left: 12px;
 }
 
 .link__activate {
